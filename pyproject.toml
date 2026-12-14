@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "git-ark"
+version = "0.1.0"
+description = "Anti-deletion, force-push-proof Git mirror, offline .bundle archiver, and append-only backup CLI (zero third-party dependencies)."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [
+  { name = "Ztqdn" }
+]
+keywords = [
+  "git",
+  "backup",
+  "mirror",
+  "archive",
+  "bundle",
+  "anti-deletion",
+  "supply-chain",
+  "cli",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Version Control :: Git",
+  "Topic :: System :: Archiving :: Backup",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+git-ark = "git_ark.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Ztqdn/git-ark"
+Repository = "https://github.com/Ztqdn/git-ark"
+Issues = "https://github.com/Ztqdn/git-ark/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

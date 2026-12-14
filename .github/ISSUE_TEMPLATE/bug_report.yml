@@ -1,0 +1,32 @@
+name: Bug Report
+description: Report a reproducible bug or unexpected backup/restore behavior
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Command & Steps to Reproduce
+      description: Paste the exact `git-ark` command and redacted manifest snippet (remove any tokens/private URLs).
+      render: bash
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python version, Git version, and `git-ark version`.
+      placeholder: "Ubuntu 24.04 / Python 3.12 / git 2.43 / git-ark 0.1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant Output / Logs
+      render: text
